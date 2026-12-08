@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="mobile-web-app-capable" content="yes">
+<title>Healthy Bites</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<style>
+  /* ===== 1. WARNA & UKURAN DASAR (ubah di sini untuk ganti tema) ===== */
+  :root {
+    --bg: #F2F6F0;
+    --ink: #14281F;
+    --muted: #5E7266;
+    --green: #1F4D3A;
+    --leaf: #3C9D63;
+    --mango: #F4B73F;
+    --chili: #E0533D;
+    --card: #FFFFFF;
+    --line: #DCE5DB;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.5;
+    min-height: 100vh;
+  }
+  .app { max-width: 480px; margin: 0 auto; padding-bottom: 40px; }
+
+  /* ===== 2. HEADER ===== */
+  header {
+    background: #fff;
+    color: var(--ink);
+    padding: 26px 20px 74px;
+    border-radius: 0 0 28px 28px;
+    box-shadow: 0 4px 18px rgba(20, 40, 31, .08);
+  }
+  .brand { display: flex; align-items: center; gap: 14px; }
+  .logo { flex: none; width: 112px; height: 104px; display: grid; place-items: center; }
+  .logo img { width: 100%; height: 100%; object-fit: contain; }
+  header h1 { font-size: 27px; font-weight: 800; letter-spacing: -0.5px; color: var(--green); line-height: 1.1; }
+  header h1 span { color: var(--leaf); }
+  header p { margin-top: 6px; font-size: 14px; color: var(--muted); max-width: 22ch; }
+
+  /* ===== 3. AREA SCAN (bingkai kamera) ===== */
+  .scan { padding: 0 20px; margin-top: -48px; }
+  .frame {
+    position: relative;
+    aspect-ratio: 1 / 1;
+    background: #E4EDE2;
+    border-radius: 22px;
+    overflow: hidden;
+    display: grid;
+    place-items: center;
+    box-shadow: 0 10px 30px rgba(20, 40, 31, .18);
+  }
+  .frame img { width: 100%; height: 100%; object-fit: cover; display: none; }
+  .frame.has-photo img { display: block; }
+  .frame.has-photo .empty { display: none; }
+  .empty { text-align: center; color: var(--muted); padding: 0 30px; }
+  .empty .plate { font-size: 54px; line-height: 1; margin-bottom: 10px; }
+  .empty b { display: block; color: var(--ink); font-size: 17px; margin-bottom: 4px; }
+
+  /* sudut bingkai ala viewfinder */
+  .corner { position: absolute; width: 34px; height: 34px; border: 4px solid var(--mango); }
+  .tl { top: 14px; left: 14px; border-right: 0; border-bottom: 0; border-radius: 12px 0 0 0; }
+  .tr { top: 14px; right: 14px; border-left: 0; border-bottom: 0; border-radius: 0 12px 0 0; }
+  .bl { bottom: 14px; left: 14px; border-right: 0; border-top: 0; border-radius: 0 0 0 12px; }
+  .br { bottom: 14px; right: 14px; border-left: 0; border-top: 0; border-radius: 0 0 12px 0; }
+
+  /* garis pemindai saat loading */
+  .laser {
+    position: absolute; left: 0; right: 0; height: 3px;
+    background: var(--mango);
+    box-shadow: 0 0 14px var(--mango);
+    display: none;
+  }
+  .frame.scanning .laser { display: block; animation: sweep 1.4s ease-in-out infinite alternate; }
+  @keyframes sweep { from { top: 8%; } to { top: 92%; } }
+
+  /* ===== 4. TOMBOL ===== */
+  .actions { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 16px; }
+  .btn {
+    border: 0; border-radius: 16px; padding: 15px 10px;
+    font-size: 16px; font-weight: 700; font-family: inherit;
+    cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px;
+  }
+  .btn:active { transform: scale(.97); }
+  .btn-main { background: var(--green); color: #fff; }
+  .btn-alt { background: var(--card); color: var(--green); border: 2px solid var(--green); }
+  .btn-go {
+    grid-column: 1 / -1; background: var(--mango); color: #3A2A00; font-size: 17px;
+  }
+  .btn-go:disabled { background: #E7E4D6; color: #9A9680; cursor: not-allowed; }
+  input[type="file"] { display: none; }
+
+  /* kolom nama makanan */
+  .field { grid-column: 1 / -1; }
+  .field label { display: block; font-size: 14px; font-weight: 700; margin-bottom: 6px; }
+  .field input {
+    width: 100%; padding: 14px 16px; font-size: 16px; font-family: inherit;
+    border: 2px solid var(--line); border-radius: 14px; background: #fff; color: var(--ink);
+  }
+  .field input:focus { outline: none; border-color: var(--leaf); }
+  .msg { grid-column: 1 / -1; font-size: 14px; color: var(--chili); display: none; }
+
+  /* pengaturan AI */
+  .settings { margin-top: 16px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 4px 16px; }
+  .settings summary { padding: 12px 0; font-weight: 700; cursor: pointer; }
+  .settings .row { margin-bottom: 12px; }
+  .settings label { display: block; font-size: 13px; font-weight: 700; margin-bottom: 4px; }
+  .settings select, .settings input { width: 100%; padding: 12px 14px; font-size: 15px; font-family: inherit; border: 2px solid var(--line); border-radius: 12px; }
+  .settings select { background: #fff; }
+  .keyrow { display: flex; gap: 8px; }
+  .keyrow input { flex: 1; min-width: 0; }
+  .keyrow button { border: 2px solid var(--line); background: #fff; border-radius: 12px; padding: 0 14px; font-size: 14px; font-weight: 700; font-family: inherit; color: var(--green); cursor: pointer; }
+  .btn-del { background: #fff; color: var(--chili); border: 2px solid var(--chili); }
+  .settings small { display: block; color: var(--muted); font-size: 12px; margin: 4px 0 10px; }
+  .settings .btn { width: 100%; margin-bottom: 12px; padding: 12px; font-size: 15px; }
+
+  .pick { display: flex; gap: 8px; }
+  .pick input { flex: 1; min-width: 0; cursor: pointer; }
+  .pick button { border: 2px solid var(--line); background: #fff; border-radius: 14px; padding: 0 16px; font-size: 16px; color: var(--muted); cursor: pointer; }
+
+  /* daftar makanan (muncul dari bawah) */
+  .sheet {
+    position: fixed; inset: 0; z-index: 50;
+    background: rgba(20,40,31,.5);
+    display: flex; align-items: flex-end; justify-content: center;
+    opacity: 0; visibility: hidden;
+    transition: opacity .3s ease, visibility 0s linear .4s;
+  }
+  .sheet.open { opacity: 1; visibility: visible; transition: opacity .3s ease; }
+  .sheet-box {
+    background: var(--bg); width: 100%; max-width: 480px; max-height: 88vh;
+    border-radius: 24px 24px 0 0; padding: 10px 16px 0;
+    display: flex; flex-direction: column;
+    transform: translateY(100%);
+    transition: transform .4s cubic-bezier(.22, 1, .36, 1);
+    box-shadow: 0 -10px 30px rgba(0,0,0,.2);
+  }
+  .sheet.open .sheet-box { transform: translateY(0); }
+  .sheet-box::before { content: ""; width: 44px; height: 5px; border-radius: 99px; background: #C9D6C8; margin: 0 auto 12px; }
+  .item.rise { animation: rise .35s cubic-bezier(.22, 1, .36, 1) both; }
+  @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) {
+    .sheet, .sheet-box { transition: none; }
+    .item.rise { animation: none; }
+  }
+  .sheet-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; font-size: 18px; }
+  .sheet-head button { border: 0; background: transparent; color: var(--green); font-weight: 700; font-size: 15px; font-family: inherit; padding: 6px; cursor: pointer; }
+  .sheet-top, .sheet-head, #q, .chips { flex-shrink: 0; }
+  #q { width: 100%; padding: 12px 14px; font-size: 16px; font-family: inherit; border: 2px solid var(--line); border-radius: 12px; }
+  .chips { display: flex; align-items: center; gap: 10px; overflow-x: auto; padding: 14px 2px 12px; scrollbar-width: none; }
+  .chips::-webkit-scrollbar { display: none; }
+  .chip { flex: none; min-height: 46px; border: 2px solid var(--line); background: #fff; border-radius: 99px; padding: 10px 20px; font-size: 16px; line-height: 1.3; font-weight: 700; font-family: inherit; color: var(--ink); cursor: pointer; white-space: nowrap; }
+  .chip.on { background: var(--green); color: #fff; border-color: var(--green); }
+  .items { flex: 1 1 auto; min-height: 0; overflow-y: auto; padding: 2px 0 24px; }
+  .item { display: block; width: 100%; text-align: left; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; margin-bottom: 8px; font-family: inherit; font-size: 16px; font-weight: 600; color: var(--ink); cursor: pointer; }
+  .item small { display: block; color: var(--muted); font-size: 13px; font-weight: 400; }
+  .item.custom { border-style: dashed; border-color: var(--leaf); }
+
+  /* ===== 5. HASIL ANALISIS ===== */
+  .result { display: none; padding: 0 20px; margin-top: 24px; }
+  .result.show { display: block; }
+  .card {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 20px; padding: 18px; margin-bottom: 14px;
+  }
+  .demo-note {
+    font-size: 13px; background: #FFF4D6; color: #6B5200;
+    border-radius: 12px; padding: 10px 12px; margin-bottom: 14px;
+  }
+  .food-name { font-size: 22px; font-weight: 800; }
+  .food-sub { color: var(--muted); font-size: 14px; }
+  .kcal { display: flex; align-items: baseline; gap: 6px; margin-top: 12px; }
+  .kcal strong { font-size: 44px; font-weight: 800; letter-spacing: -1px; }
+  .kcal span { color: var(--muted); }
+
+  .macro { margin-top: 14px; }
+  .macro-top { display: flex; justify-content: space-between; font-size: 15px; font-weight: 600; }
+  .bar { height: 10px; background: #E9F0E7; border-radius: 99px; margin-top: 6px; overflow: hidden; }
+  .bar i { display: block; height: 100%; border-radius: 99px; width: 0; transition: width .8s ease; }
+
+  .score-row { display: flex; align-items: center; gap: 16px; }
+  .score {
+    width: 84px; height: 84px; border-radius: 50%;
+    display: grid; place-items: center; flex-shrink: 0;
+    font-size: 28px; font-weight: 800; color: var(--ink);
+    background: conic-gradient(var(--c) calc(var(--p) * 1%), #E9F0E7 0);
+    position: relative;
+  }
+  .score::after { content: ""; position: absolute; inset: 9px; background: #fff; border-radius: 50%; }
+  .score b { position: relative; z-index: 1; }
+  .score-row h3 { font-size: 18px; }
+  .score-row p { font-size: 14px; color: var(--muted); }
+
+  .tips h3 { font-size: 18px; margin-bottom: 8px; }
+  .tips ul { list-style: none; }
+  .tips li { padding: 10px 0 10px 28px; position: relative; border-top: 1px solid var(--line); font-size: 15px; }
+  .tips li:first-child { border-top: 0; }
+  .tips li::before { content: "✔"; position: absolute; left: 0; color: var(--leaf); font-weight: 800; }
+
+  .school { text-align: center; padding: 22px 0 8px; }
+  .school img { width: 50px; height: auto; opacity: .5; display: block; margin: 0 auto; }
+  .saran { display: inline-block; margin-top: 8px; color: #8E9A92; font-size: 14px; text-decoration: underline; }
+  footer { text-align: center; color: var(--muted); font-size: 12px; padding: 10px 24px 0; }
+</style>
+</head>
+<body>
+<div class="app">
+
+  <header>
+    <div class="brand">
+      <div class="logo"><img src="data:image/png;base64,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" alt="Logo Healthy Bites"></div>
+      <div>
+        <h1>Healthy <span>Bites</span></h1>
+        <p>Foto makananmu, lihat kalori dan gizinya.</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== AREA FOTO ===== -->
+  <section class="scan">
+    <div class="frame" id="frame">
+      <div class="empty">
+        <div class="plate">🍛</div>
+        <b>Belum ada foto</b>
+        Ambil foto atau pilih dari galeri
+      </div>
+      <img id="preview" alt="Foto makanan">
+      <span class="corner tl"></span><span class="corner tr"></span>
+      <span class="corner bl"></span><span class="corner br"></span>
+      <div class="laser"></div>
+    </div>
+
+    <div class="actions">
+      <!-- capture="environment" membuka kamera belakang HP -->
+      <input type="file" id="camInput" accept="image/*" capture="environment">
+      <!-- tanpa capture = membuka galeri -->
+      <input type="file" id="galInput" accept="image/*">
+
+      <button class="btn btn-main" id="camBtn">📷 Kamera</button>
+      <button class="btn btn-alt" id="galBtn">🖼️ Galeri</button>
+      <div class="field">
+        <label for="foodInput">Nama makanan (opsional)</label>
+        <div class="pick">
+          <input type="text" id="foodInput" readonly inputmode="none" placeholder="Pilih dari daftar makanan">
+          <button type="button" id="clearFood" aria-label="Kosongkan">✕</button>
+        </div>
+      </div>
+      <button class="btn btn-go" id="scanBtn" disabled>Analisis makanan</button>
+      <p class="msg" id="msg"></p>
+    </div>
+
+    <details class="settings" id="settings">
+      <summary>⚙️ Pengaturan AI</summary>
+      <div class="row">
+        <label for="provSel">Penyedia AI</label>
+        <select id="provSel">
+          <option value="gemini">Gemini (Google)</option>
+          <option value="enrai">Enrai (enrai.web.id)</option>
+        </select>
+        <small id="provHelp"></small>
+      </div>
+      <div class="row">
+        <label for="keyInput">Kunci API</label>
+        <div class="keyrow">
+          <input type="password" id="keyInput" placeholder="Tempel kunci di sini" autocomplete="off" autocapitalize="off" spellcheck="false">
+          <button type="button" id="showKey">Lihat</button>
+        </div>
+        <small>Kunci hanya disimpan di HP ini. Foto dikirim ke penyedia AI yang dipilih untuk dianalisis.</small>
+      </div>
+      <div class="row">
+        <label for="modelInput">Nama model</label>
+        <input type="text" id="modelInput">
+      </div>
+      <button class="btn btn-main" id="saveBtn">Simpan pengaturan</button>
+      <button class="btn btn-del" id="delKeyBtn">Hapus kunci</button>
+    </details>
+  </section>
+
+  <!-- ===== HASIL ===== -->
+  <section class="result" id="result">
+    <div class="demo-note" id="note">Angka ini perkiraan untuk satu porsi umum, diambil dari daftar makanan bawaan. Pengenalan otomatis dari foto belum aktif.</div>
+
+    <div class="card">
+      <div class="food-name" id="foodName"></div>
+      <div class="food-sub" id="foodSub"></div>
+      <div class="kcal"><strong id="kcal">0</strong><span>kkal</span></div>
+
+      <div class="macro">
+        <div class="macro-top"><span>Protein</span><span id="pTxt"></span></div>
+        <div class="bar"><i id="pBar" style="background:var(--leaf)"></i></div>
+      </div>
+      <div class="macro">
+        <div class="macro-top"><span>Lemak</span><span id="fTxt"></span></div>
+        <div class="bar"><i id="fBar" style="background:var(--mango)"></i></div>
+      </div>
+      <div class="macro">
+        <div class="macro-top"><span>Karbohidrat</span><span id="cTxt"></span></div>
+        <div class="bar"><i id="cBar" style="background:var(--chili)"></i></div>
+      </div>
+    </div>
+
+    <div class="card score-row">
+      <div class="score" id="score"><b id="scoreNum">0</b></div>
+      <div>
+        <h3 id="scoreLabel"></h3>
+        <p id="scoreDesc"></p>
+      </div>
+    </div>
+
+    <div class="card tips">
+      <h3>Saran agar lebih bergizi</h3>
+      <ul id="tipList"></ul>
+    </div>
+  </section>
+
+  <footer>Perkiraan gizi bukan pengganti saran dokter atau ahli gizi.</footer>
+  <div class="school"><img alt="Logo sekolah" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAANwAAAErCAMAAACCZB2mAAABIFBMVEVYIBxmYSWknSIkH1bp55nm4FAdFR4ppyId2iyZJCmbolkQEBDc1CtXoCzXKCpiXV3e4N9ZXI2gnqETEhKozWgWWxnEuS2FdyQn3EYFBOEaHI0ODg6sr8l0p01PHUrSMEM7QVTFuFgvskXCurqFd3KkMEW7xMd5hI+6zqVpyk7GvMeDfIw/Q5BHxjf8/PsCAtEAAAAF7Sb88woWFhL67AYJBwglJSXmIiv8+CooJhDz6TQGBrMF8ihJR0jo6OkMCGyZmZjVKC4jGxDW19XpHCv79qhQSxQIB5FXWVi0trTJyMkF7Bs2NjVvZxGpp6lpaWxlWhF3dnWKiIgb1TQBOgUVGC7Qxy8ZIxA5NA9XUxOvpywODg4SEhKPhyuzKjIVFGxfe5mlAAAAYHRSTlP+/v/+///w/////57////+//7+I//+//////9e/v7+//7////+///+//////////8A///+//7+///+/////v///v/+/v/////+/v7//f/+/v/+/v///v//////c0b////0Nv/SAAA9GUlEQVR42t19iV/aXNN2AiYioiC22kVte7e9t+d905ZDYgISMfRmM4SlN4u06v//X3wzc07CGja1fd7v/FpFCMm5MjPXLGeSSJ8fMH7oOnvSobPDh8xPesiXd+HwTzoY2/114PRqrVbzak8xPM+reVH9l4E7VPWO9qSjre8e/iJwYHK21m7CaNPPRxt8n8miVmP6rwL3nblayeg+wYhGo92ujnvXf/wicKre1mpqtPJEI2qUtOaDjO4B4A6Z7mnt7n3+05OM/CXsvvMgZyA9hCslW3PVJwN3rxe0LUt//SvAAVc2tTp7Msl9umeGrUkP0csHgGOsqBX17qunA6fXwOjUXwHuh26kNFc3nk5yFhKW/gC+3BjcIYQnWl13nhCcoboprfAAvZQexJUdXZKeDpwk0SE29+PS5lzp2lpB/ShdPhW4qHSmJ7W6w17/bHAguA4YhPRRiq4OLp9f40Tko9JHVS89hFKkzemkriX1nXUkl69criFmBCcBpXib+3HpQU5O+ni3BrhX92fRyjpqebejurZdYOrPBfeasd8hIdl5cyVFV4+nzj5+XAPdvXR1hZRSZJta3YbgVP2tZhvq3fndyjaXf6XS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"><a class="saran" href="https://docs.google.com/forms/d/e/1FAIpQLSd_6VdDIPmw_vSQbbkG4sbw1RXlC3w5eoNCWw3l0-BVrFf2qQ/viewform" target="_blank" rel="noopener">Saran</a></div>
+</div>
+
+<div class="sheet" id="sheet">
+  <div class="sheet-box">
+    <div class="sheet-head"><b>Pilih makanan</b><button type="button" id="sheetClose">Tutup</button></div>
+    <input type="search" id="q" placeholder="Cari makanan (opsional)" autocomplete="off">
+    <div class="chips" id="chips"></div>
+    <div class="items" id="items"></div>
+  </div>
+</div>
+
+<script>
+  // ===== A. Ambil elemen dari halaman =====
+  const frame = document.getElementById('frame');
+  const preview = document.getElementById('preview');
+  const camInput = document.getElementById('camInput');
+  const galInput = document.getElementById('galInput');
+  const scanBtn = document.getElementById('scanBtn');
+  const result = document.getElementById('result');
+  const foodInput = document.getElementById('foodInput');
+  const msg = document.getElementById('msg');
+  const note = document.getElementById('note');
+  const keyInput = document.getElementById('keyInput');
+  const modelInput = document.getElementById('modelInput');
+  let photoFile = null; // foto yang dipilih
+
+  // ===== B. Pengaturan AI (disimpan di HP ini) =====
+  const provSel = document.getElementById('provSel');
+  const provHelp = document.getElementById('provHelp');
+  const PROV = {
+    gemini: { model: 'gemini-3.5-flash', help: 'Gratis: buat kunci di aistudio.google.com/apikey. Kalau muncul "model tidak ditemukan", ganti nama model dengan Flash terbaru.' },
+    enrai:  { model: 'Chatgpt', help: 'Buat kunci di enrai.web.id (Dashboard > API Keys). Belum pasti bisa membaca foto; kalau gagal, pakai Gemini.' }
+  };
+  function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  function recall(k) { try { return localStorage.getItem(k) || ''; } catch (e) { return ''; } }
+  function loadProvider() {
+    const p = provSel.value;
+    keyInput.value = recall('fs_key_' + p);
+    modelInput.value = recall('fs_model_' + p) || PROV[p].model;
+    provHelp.textContent = PROV[p].help;
+  }
+  provSel.value = recall('fs_prov') || 'gemini';
+  provSel.onchange = () => { store('fs_prov', provSel.value); loadProvider(); };
+  loadProvider();
+  document.getElementById('saveBtn').onclick = () => {
+    const p = provSel.value;
+    store('fs_prov', p);
+    store('fs_key_' + p, keyInput.value.trim());
+    store('fs_model_' + p, modelInput.value.trim());
+    document.getElementById('settings').open = false;
+    showMsg('Pengaturan tersimpan.', false);
+  };
+
+  // Tombol Lihat / Sembunyikan kunci
+  document.getElementById('showKey').onclick = (e) => {
+    const hidden = keyInput.type === 'password';
+    keyInput.type = hidden ? 'text' : 'password';
+    e.target.textContent = hidden ? 'Sembunyi' : 'Lihat';
+  };
+  // Tombol Hapus kunci (menghapus dari kolom dan dari HP ini)
+  document.getElementById('delKeyBtn').onclick = () => {
+    keyInput.value = '';
+    try { localStorage.removeItem('fs_key_' + provSel.value); } catch (e) {}
+    showMsg('Kunci dihapus.', false);
+  };
+
+  function showMsg(text, isError) {
+    msg.textContent = text;
+    msg.style.color = isError === false ? 'var(--green)' : 'var(--chili)';
+    msg.style.display = 'block';
+  }
+  function updateBtn() {
+    scanBtn.disabled = !(photoFile || foodInput.value.trim());
+  }
+
+  // ===== C. Kamera & galeri =====
+  document.getElementById('camBtn').onclick = () => camInput.click();
+  document.getElementById('galBtn').onclick = () => galInput.click();
+  camInput.onchange = handlePhoto;
+  galInput.onchange = handlePhoto;
+
+  function handlePhoto(e) {
+    const file = e.target.files[0];
+    if (!file) return;
+    photoFile = file;
+    preview.src = URL.createObjectURL(file);
+    frame.classList.add('has-photo');
+    result.classList.remove('show');
+    msg.style.display = 'none';
+    updateBtn();
+  }
+  foodInput.oninput = () => { updateBtn(); msg.style.display = 'none'; };
+
+  // Perkecil foto agar cepat terkirim, lalu ubah jadi teks base64
+  function shrinkPhoto() {
+    return new Promise((resolve, reject) => {
+      const img = new Image();
+      img.onload = () => {
+        const max = 800;
+        const scale = Math.min(1, max / Math.max(img.width, img.height));
+        const c = document.createElement('canvas');
+        c.width = Math.round(img.width * scale);
+        c.height = Math.round(img.height * scale);
+        c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+        resolve(c.toDataURL('image/jpeg', 0.8).split(',')[1]);
+      };
+      img.onerror = () => reject(new Error('Foto tidak bisa dibaca.'));
+      img.src = preview.src;
+    });
+  }
+
+  // ===== D. Daftar makanan bawaan (tanpa internet) =====
+  // p = protein, f = lemak, c = karbohidrat (gram)
+  const foods = [
+    { name: 'Nasi Goreng', keys: ['nasi goreng'], sub: '1 piring (± 300 g)', kcal: 520, p: 22, f: 18, c: 68, score: 55,
+      tips: ['Tambahkan sayuran seperti sawi atau tomat.', 'Kurangi minyak saat menumis.', 'Tambah telur rebus, kurangi porsi nasi.'] },
+    { name: 'Gado-gado', keys: ['gado'], sub: '1 porsi (± 350 g)', kcal: 380, p: 16, f: 20, c: 34, score: 82,
+      tips: ['Pilih bumbu kacang secukupnya.', 'Tambahkan telur rebus untuk protein.', 'Kurangi kerupuk sebagai pelengkap.'] },
+    { name: 'Ayam Goreng + Nasi', keys: ['ayam goreng nasi', 'nasi ayam', 'nasi dan ayam', 'ayam nasi'], sub: '1 porsi (± 400 g)', kcal: 640, p: 30, f: 28, c: 66, score: 42,
+      tips: ['Ganti ayam goreng dengan ayam panggang atau rebus.', 'Tambahkan lalapan atau sayur bening.', 'Lepas kulit ayam untuk mengurangi lemak.'] },
+    { name: 'Ayam Goreng', keys: ['ayam goreng', 'fried chicken'], sub: '1 potong (± 100 g)', kcal: 250, p: 20, f: 17, c: 6, score: 50,
+      tips: ['Lepas kulitnya untuk mengurangi lemak.', 'Pasangkan dengan sayur, bukan hanya nasi.', 'Coba ayam panggang atau rebus.'] },
+    { name: 'Nasi Putih', keys: ['nasi putih', 'nasi'], sub: '1 mangkuk (± 200 g)', kcal: 260, p: 5, f: 1, c: 57, score: 50,
+      tips: ['Kurangi porsi, tambah sayur dan lauk protein.', 'Coba campur dengan nasi merah.', 'Makan perlahan agar cepat kenyang.'] },
+    { name: 'Mie Goreng', keys: ['mie goreng', 'mi goreng', 'bakmi goreng'], sub: '1 piring (± 300 g)', kcal: 560, p: 14, f: 22, c: 76, score: 40,
+      tips: ['Tambahkan sayuran dan telur.', 'Kurangi minyak dan kecap manis.', 'Bagi porsi dengan teman.'] },
+    { name: 'Bakso', keys: ['bakso'], sub: '1 mangkuk (± 350 g)', kcal: 400, p: 20, f: 15, c: 45, score: 55,
+      tips: ['Tambahkan sayur sawi.', 'Kurangi saus, sambal, dan kecap.', 'Kurangi mie atau bihun.'] },
+    { name: 'Soto Ayam', keys: ['soto'], sub: '1 mangkuk (± 350 g)', kcal: 300, p: 22, f: 12, c: 25, score: 72,
+      tips: ['Tambahkan sayuran dan telur.', 'Kurangi nasi atau sambal kacang.', 'Pilih kuah yang tidak terlalu berminyak.'] },
+    { name: 'Sate Ayam', keys: ['sate'], sub: '10 tusuk + bumbu', kcal: 350, p: 28, f: 18, c: 18, score: 62,
+      tips: ['Kurangi bumbu kacang.', 'Tambahkan irisan timun atau tomat.', 'Pilih lontong secukupnya.'] },
+    { name: 'Rendang', keys: ['rendang'], sub: '1 potong (± 80 g)', kcal: 230, p: 18, f: 16, c: 4, score: 45,
+      tips: ['Cukup 1 potong, tambah sayur.', 'Pilih bagian daging tanpa lemak.', 'Imbangi dengan sayur rebus.'] },
+    { name: 'Nasi Uduk', keys: ['nasi uduk', 'uduk'], sub: '1 porsi (± 300 g)', kcal: 450, p: 10, f: 16, c: 65, score: 45,
+      tips: ['Tambahkan lalapan dan telur rebus.', 'Kurangi bawang goreng dan sambal kacang.', 'Kurangi porsi nasi.'] },
+    { name: 'Tempe Goreng', keys: ['tempe'], sub: '3 potong (± 60 g)', kcal: 200, p: 12, f: 13, c: 10, score: 65,
+      tips: ['Coba tempe kukus atau panggang.', 'Tiriskan minyak dengan tisu.', 'Pasangkan dengan sayur.'] },
+    { name: 'Pecel Sayur', keys: ['pecel'], sub: '1 porsi (± 300 g)', kcal: 320, p: 14, f: 16, c: 32, score: 80,
+      tips: ['Kurangi bumbu kacang.', 'Tambahkan tempe atau telur untuk protein.', 'Pilih nasi dalam porsi kecil.'] },
+    { name: 'Telur Rebus', keys: ['telur rebus', 'telur'], sub: '1 butir (± 50 g)', kcal: 75, p: 6, f: 5, c: 1, score: 85,
+      tips: ['Pasangkan dengan sayur dan karbohidrat kompleks.', 'Lebih sehat daripada digoreng.', 'Cukup 1–2 butir per hari.'] },
+    { name: 'Pisang', keys: ['pisang'], sub: '1 buah sedang', kcal: 105, p: 1, f: 0, c: 27, score: 85,
+      tips: ['Cocok jadi camilan sehat.', 'Pasangkan dengan yoghurt atau kacang untuk protein.', 'Pilih yang tidak terlalu matang jika ingin gula lebih rendah.'] },
+    { name: 'Bubur Ayam', keys: ['bubur'], sub: '1 mangkuk (± 350 g)', kcal: 330, p: 14, f: 10, c: 45, score: 60,
+      tips: ['Tambahkan sayur dan telur.', 'Kurangi kerupuk dan bawang goreng.', 'Kurangi kecap dan sambal.'] },
+    { name: 'Salad Buah', keys: ['salad buah'], sub: '1 mangkuk (± 200 g)', kcal: 180, p: 2, f: 6, c: 30, score: 75,
+      tips: ['Kurangi mayones atau susu kental manis.', 'Ganti dressing dengan yoghurt tawar.', 'Pilih buah beragam warna.'] },
+    { name: 'Salad Sayur', keys: ['salad'], sub: '1 mangkuk (± 200 g)', kcal: 120, p: 3, f: 8, c: 10, score: 88,
+      tips: ['Pisahkan dressing, pakai secukupnya.', 'Tambahkan telur rebus atau ayam untuk protein.', 'Kurangi topping kerupuk atau crouton.'] },
+    { name: 'Ricebowl Ayam', keys: ['ricebowl', 'rice bowl'], sub: '1 mangkuk (± 350 g)', kcal: 550, p: 28, f: 16, c: 72, score: 52,
+      tips: ['Kurangi nasi, tambah sayur.', 'Pilih saus yang tidak terlalu manis.', 'Pilih ayam panggang daripada goreng.'] },
+    { name: 'Mie Instan', keys: ['mie instan', 'mi instan', 'indomie', 'mie kuah'], sub: '1 bungkus (± 75 g mie)', kcal: 380, p: 8, f: 14, c: 54, score: 25,
+      tips: ['Pakai setengah bumbu untuk kurangi garam.', 'Tambahkan telur dan sayur.', 'Cukup sesekali, jangan sering.'] },
+    { name: 'Mie Instan Goreng', keys: ['mie instan goreng', 'indomie goreng', 'mi instan goreng', 'mie goreng instan'], sub: '1 bungkus (± 85 g mie)', kcal: 400, p: 9, f: 16, c: 56, score: 25,
+      tips: ['Pakai setengah bumbu dan minyak bumbu.', 'Tambahkan telur dan sayur.', 'Cukup sesekali, jangan sering.'] },
+    { name: 'Gorengan', keys: ['gorengan', 'bakwan', 'bala-bala', 'weci', 'combro', 'misro'], sub: '3 buah (± 120 g)', kcal: 330, p: 6, f: 20, c: 32, score: 35,
+      tips: ['Tiriskan minyak dengan tisu.', 'Batasi 1–2 potong.', 'Pasangkan dengan sayur atau buah.'] },
+    { name: 'Tahu Goreng', keys: ['tahu'], sub: '3 potong (± 100 g)', kcal: 220, p: 13, f: 15, c: 8, score: 50,
+      tips: ['Pilih tahu rebus atau kukus.', 'Tiriskan minyaknya.', 'Pasangkan dengan sayur.'] },
+    { name: 'Pisang Goreng', keys: ['pisang goreng'], sub: '2 buah (± 100 g)', kcal: 250, p: 2, f: 12, c: 33, score: 35,
+      tips: ['Tiriskan minyaknya.', 'Kurangi taburan gula atau susu kental.', 'Sesekali ganti dengan pisang segar.'] },
+    { name: 'Nugget Ayam', keys: ['nugget'], sub: '5 potong (± 100 g)', kcal: 280, p: 14, f: 17, c: 16, score: 35,
+      tips: ['Pilih dipanggang atau air fryer.', 'Kurangi saus tomat dan mayones.', 'Tambahkan sayur sebagai pendamping.'] },
+    { name: 'Sosis Goreng', keys: ['sosis'], sub: '2 buah (± 80 g)', kcal: 220, p: 9, f: 18, c: 6, score: 30,
+      tips: ['Pilih dipanggang atau direbus.', 'Batasi porsi, sosis tinggi garam.', 'Tambahkan sayur.'] },
+    { name: 'Keripik Kentang', keys: ['keripik', 'kripik', 'chip'], sub: '1 bungkus kecil (± 50 g)', kcal: 270, p: 3, f: 17, c: 26, score: 20,
+      tips: ['Tuang ke mangkuk, jangan makan dari bungkusnya.', 'Ganti dengan kacang tanpa garam.', 'Batasi, hanya sesekali.'] },
+    { name: 'Biskuit', keys: ['biskuit', 'biscuit'], sub: '4 keping (± 40 g)', kcal: 190, p: 3, f: 8, c: 27, score: 35,
+      tips: ['Pilih biskuit gandum utuh.', 'Batasi 2–4 keping.', 'Pasangkan dengan susu atau buah.'] },
+    { name: 'Wafer', keys: ['wafer'], sub: '1 bungkus (± 40 g)', kcal: 210, p: 2, f: 11, c: 26, score: 25,
+      tips: ['Batasi, kandungan gula dan lemaknya tinggi.', 'Ganti dengan buah.', 'Jangan makan sambil menonton.'] },
+    { name: 'Cokelat Batangan', keys: ['cokelat', 'coklat', 'chocolate'], sub: '1 batang kecil (± 40 g)', kcal: 210, p: 2, f: 13, c: 22, score: 30,
+      tips: ['Pilih cokelat hitam (kakao tinggi).', 'Batasi 1–2 kotak.', 'Pasangkan dengan buah atau kacang.'] },
+    { name: 'Es Krim', keys: ['es krim', 'eskrim', 'ice cream'], sub: '1 cup (± 100 g)', kcal: 210, p: 4, f: 11, c: 24, score: 30,
+      tips: ['Pilih porsi kecil.', 'Hindari topping tambahan.', 'Sesekali ganti dengan buah beku.'] },
+    { name: 'Donat', keys: ['donat', 'donut'], sub: '1 buah (± 70 g)', kcal: 270, p: 3, f: 14, c: 34, score: 25,
+      tips: ['Pilih donat tanpa glasir tebal.', 'Bagi dua dengan teman.', 'Sesekali saja, bukan untuk sarapan harian.'] },
+    { name: 'Roti Tawar + Selai', keys: ['roti tawar', 'roti selai', 'roti'], sub: '2 lembar + selai', kcal: 220, p: 5, f: 4, c: 42, score: 40,
+      tips: ['Pilih roti gandum utuh.', 'Kurangi selai, tambah telur atau selai kacang.', 'Tambahkan buah.'] },
+    { name: 'Roti Manis', keys: ['roti manis', 'roti cokelat', 'roti isi'], sub: '1 buah (± 80 g)', kcal: 250, p: 6, f: 7, c: 42, score: 35,
+      tips: ['Pilih yang isinya tidak terlalu manis.', 'Pasangkan dengan susu tanpa gula.', 'Batasi 1 buah.'] },
+    { name: 'Kentang Goreng', keys: ['kentang goreng', 'french fries'], sub: '1 porsi sedang (± 115 g)', kcal: 365, p: 4, f: 17, c: 48, score: 30,
+      tips: ['Pilih porsi kecil.', 'Kurangi garam dan saus.', 'Ganti dengan kentang rebus atau panggang.'] },
+    { name: 'Burger', keys: ['burger'], sub: '1 buah (± 200 g)', kcal: 520, p: 25, f: 26, c: 42, score: 35,
+      tips: ['Tambahkan selada dan tomat.', 'Hindari keju dan saus ekstra.', 'Pilih porsi kecil.'] },
+    { name: 'Pizza', keys: ['pizza'], sub: '2 potong (± 200 g)', kcal: 570, p: 24, f: 22, c: 68, score: 30,
+      tips: ['Pilih topping sayur.', 'Batasi 1–2 potong.', 'Pasangkan dengan salad.'] },
+    { name: 'Ayam Krispi', keys: ['ayam krispi', 'fried chicken', 'ayam crispy'], sub: '1 potong (± 120 g)', kcal: 320, p: 22, f: 20, c: 12, score: 35,
+      tips: ['Lepas kulit krispinya.', 'Pasangkan dengan sayur, bukan kentang goreng.', 'Pilih ayam panggang kalau ada.'] },
+    { name: 'Kornet', keys: ['kornet', 'corned beef'], sub: '3 sendok makan (± 60 g)', kcal: 150, p: 9, f: 11, c: 1, score: 30,
+      tips: ['Tumis dengan banyak sayur.', 'Batasi, kandungan garamnya tinggi.', 'Kurangi minyak saat memasak.'] },
+    { name: 'Cireng', keys: ['cireng'], sub: '5 buah (± 100 g)', kcal: 260, p: 2, f: 9, c: 42, score: 30,
+      tips: ['Pilih yang digoreng sedikit minyak.', 'Kurangi saus sambal manis.', 'Pasangkan dengan buah.'] },
+    { name: 'Cilok', keys: ['cilok'], sub: '10 butir + bumbu (± 120 g)', kcal: 220, p: 5, f: 5, c: 38, score: 35,
+      tips: ['Kurangi bumbu kacang dan saus.', 'Tambahkan sayur atau telur.', 'Batasi porsi.'] },
+    { name: 'Siomay & Batagor', keys: ['siomay', 'batagor'], sub: '1 porsi (± 200 g)', kcal: 350, p: 14, f: 14, c: 40, score: 50,
+      tips: ['Kurangi bumbu kacang.', 'Pilih siomay kukus daripada batagor goreng.', 'Tambahkan sayur rebus.'] },
+    { name: 'Mie Ayam', keys: ['mie ayam', 'mi ayam'], sub: '1 mangkuk (± 350 g)', kcal: 480, p: 16, f: 16, c: 65, score: 40,
+      tips: ['Tambahkan sawi.', 'Kurangi kecap dan minyak ayam.', 'Kurangi porsi mie, tambah ayam.'] },
+    { name: 'Telur Dadar', keys: ['telur dadar', 'telur goreng', 'telur ceplok', 'omelet'], sub: '1 butir', kcal: 110, p: 7, f: 9, c: 1, score: 60,
+      tips: ['Pakai sedikit minyak.', 'Tambahkan sayur seperti tomat atau daun bawang.', 'Pasangkan dengan nasi porsi kecil.'] },
+    { name: 'Minuman Bersoda', keys: ['soda', 'cola', 'minuman bersoda'], sub: '1 kaleng (330 ml)', kcal: 140, p: 0, f: 0, c: 35, score: 10,
+      tips: ['Ganti dengan air putih atau air soda tanpa gula.', 'Batasi, sesekali saja.', 'Jangan diminum setiap hari.'] },
+    { name: 'Teh Kemasan Manis', keys: ['teh kemasan', 'teh botol', 'teh manis', 'es teh'], sub: '1 botol (± 350 ml)', kcal: 120, p: 0, f: 0, c: 30, score: 20,
+      tips: ['Pilih yang tanpa gula.', 'Seduh sendiri, gula secukupnya.', 'Selingi dengan air putih.'] },
+    { name: 'Kopi Susu', keys: ['kopi susu', 'es kopi', 'kopi gula aren'], sub: '1 gelas (± 250 ml)', kcal: 200, p: 4, f: 6, c: 32, score: 30,
+      tips: ['Kurangi gula atau sirup.', 'Pilih ukuran kecil.', 'Batasi 1 gelas per hari.'] },
+    { name: 'Boba / Teh Susu', keys: ['boba', 'bubble tea', 'teh susu'], sub: '1 gelas (± 500 ml)', kcal: 400, p: 3, f: 8, c: 78, score: 15,
+      tips: ['Pilih gula 25–50%.', 'Kurangi atau tanpa topping boba.', 'Pilih ukuran kecil dan sesekali saja.'] },
+    { name: 'Susu Cokelat', keys: ['susu cokelat', 'susu coklat'], sub: '1 kotak (200 ml)', kcal: 150, p: 6, f: 4, c: 22, score: 45,
+      tips: ['Pilih yang rendah gula.', 'Bisa diganti susu putih.', 'Batasi 1 kotak.'] },
+    { name: 'Yoghurt Manis', keys: ['yoghurt', 'yogurt'], sub: '1 cup (± 150 ml)', kcal: 120, p: 4, f: 3, c: 20, score: 55,
+      tips: ['Pilih yoghurt tawar lalu tambah buah.', 'Cek label gula.', 'Tambahkan oat atau kacang.'] },
+    { name: 'Sereal Sarapan', keys: ['sereal', 'cereal'], sub: '1 mangkuk + susu', kcal: 190, p: 5, f: 3, c: 36, score: 40,
+      tips: ['Pilih sereal gandum utuh tanpa gula tambahan.', 'Tambahkan buah.', 'Ukur porsinya.'] },
+    { name: 'Permen', keys: ['permen'], sub: '5 buah (± 20 g)', kcal: 80, p: 0, f: 0, c: 20, score: 10,
+      tips: ['Batasi, hanya gula.', 'Sikat gigi setelahnya.', 'Ganti dengan buah.'] },
+    { name: 'Seblak', keys: ['seblak'], sub: '1 porsi (± 250 g)', kcal: 400, p: 12, f: 20, c: 45, score: 30,
+      tips: ['Kurangi level pedas dan minyak.', 'Tambahkan sayur dan telur.', 'Kurangi kerupuk, tambah protein.'] },
+    { name: 'Martabak Manis', keys: ['martabak manis', 'martabak', 'terang bulan'], sub: '1 potong (± 100 g)', kcal: 330, p: 6, f: 14, c: 45, score: 25,
+      tips: ['Cukup 1 potong, bagi dengan teman.', 'Kurangi topping cokelat dan susu.', 'Pasangkan dengan teh tanpa gula.'] },
+    { name: 'Martabak Telur', keys: ['martabak telur', 'martabak asin'], sub: '1 potong (± 120 g)', kcal: 300, p: 12, f: 18, c: 22, score: 35,
+      tips: ['Tiriskan minyaknya.', 'Tambahkan acar atau timun.', 'Batasi 1 potong.'] },
+    { name: 'Cimol', keys: ['cimol'], sub: '10 butir (± 100 g)', kcal: 250, p: 3, f: 10, c: 38, score: 30,
+      tips: ['Kurangi bumbu tabur dan saus.', 'Batasi porsi.', 'Pasangkan dengan buah.'] },
+    { name: 'Telur Gulung', keys: ['telur gulung'], sub: '3 tusuk (± 60 g)', kcal: 160, p: 6, f: 10, c: 10, score: 35,
+      tips: ['Kurangi saus.', 'Pilih yang digoreng sedikit minyak.', 'Batasi 3 tusuk.'] },
+    { name: 'Basreng', keys: ['basreng', 'bakso goreng'], sub: '1 bungkus kecil (± 50 g)', kcal: 230, p: 8, f: 12, c: 22, score: 25,
+      tips: ['Batasi, tinggi garam dan minyak.', 'Kurangi bumbu pedas.', 'Selingi dengan air putih.'] },
+    { name: 'Sempol', keys: ['sempol'], sub: '3 tusuk (± 90 g)', kcal: 240, p: 9, f: 11, c: 27, score: 35,
+      tips: ['Kurangi saus.', 'Pilih yang tidak terlalu berminyak.', 'Tambahkan lalapan.'] },
+    { name: 'Tahu Bulat', keys: ['tahu bulat'], sub: '5 butir (± 80 g)', kcal: 200, p: 7, f: 12, c: 16, score: 40,
+      tips: ['Tiriskan minyaknya.', 'Kurangi bumbu tabur.', 'Batasi 5 butir.'] },
+    { name: 'Tahu Crispy', keys: ['tahu crispy', 'tahu krispi'], sub: '1 porsi (± 80 g)', kcal: 230, p: 7, f: 14, c: 18, score: 35,
+      tips: ['Pilih tahu rebus atau panggang.', 'Kurangi bumbu tabur.', 'Pasangkan dengan sayur.'] },
+    { name: 'Risoles', keys: ['risoles', 'risol'], sub: '1 buah (± 70 g)', kcal: 170, p: 5, f: 8, c: 20, score: 40,
+      tips: ['Pilih yang isian sayurnya banyak.', 'Tiriskan minyaknya.', 'Batasi 1–2 buah.'] },
+    { name: 'Lumpia Goreng', keys: ['lumpia'], sub: '2 buah (± 80 g)', kcal: 220, p: 6, f: 11, c: 24, score: 40,
+      tips: ['Pilih lumpia basah atau kukus.', 'Kurangi saus manis.', 'Pasangkan dengan sayur.'] },
+    { name: 'Pastel', keys: ['pastel'], sub: '1 buah (± 70 g)', kcal: 180, p: 4, f: 9, c: 21, score: 40,
+      tips: ['Tiriskan minyaknya.', 'Pilih isian sayur.', 'Batasi 1–2 buah.'] },
+    { name: 'Dadar Gulung', keys: ['dadar gulung'], sub: '2 buah (± 80 g)', kcal: 200, p: 3, f: 6, c: 34, score: 40,
+      tips: ['Batasi 1–2 buah.', 'Pasangkan dengan buah.', 'Pilih yang tidak terlalu manis.'] },
+    { name: 'Klepon', keys: ['klepon'], sub: '4 butir (± 80 g)', kcal: 180, p: 2, f: 4, c: 36, score: 40,
+      tips: ['Batasi 3–4 butir.', 'Pasangkan dengan buah.', 'Hindari makan tengah malam.'] },
+    { name: 'Onde-onde', keys: ['onde-onde', 'onde onde'], sub: '2 buah (± 70 g)', kcal: 250, p: 4, f: 10, c: 36, score: 30,
+      tips: ['Cukup 1–2 buah.', 'Pasangkan dengan teh tawar.', 'Tiriskan minyaknya.'] },
+    { name: 'Kue Cubit', keys: ['kue cubit'], sub: '5 buah (± 60 g)', kcal: 200, p: 4, f: 8, c: 28, score: 35,
+      tips: ['Pilih topping lebih sedikit.', 'Bagi dengan teman.', 'Pasangkan dengan buah.'] },
+    { name: 'Kue Lapis', keys: ['kue lapis'], sub: '2 potong (± 80 g)', kcal: 180, p: 2, f: 3, c: 38, score: 40,
+      tips: ['Batasi 1–2 potong.', 'Pasangkan dengan buah.', 'Pilih yang tidak terlalu manis.'] },
+    { name: 'Pukis', keys: ['pukis'], sub: '3 buah (± 60 g)', kcal: 190, p: 4, f: 8, c: 26, score: 40,
+      tips: ['Pilih topping sedikit.', 'Batasi 3 buah.', 'Pasangkan dengan buah.'] },
+    { name: 'Cakwe', keys: ['cakwe', 'cakue'], sub: '2 potong (± 60 g)', kcal: 200, p: 5, f: 10, c: 22, score: 30,
+      tips: ['Tiriskan minyaknya.', 'Kurangi saus.', 'Batasi 1–2 potong.'] },
+    { name: 'Roti Bakar', keys: ['roti bakar'], sub: '1 porsi (2 lembar + isian)', kcal: 340, p: 8, f: 12, c: 48, score: 35,
+      tips: ['Pilih roti gandum.', 'Kurangi cokelat atau susu kental manis.', 'Tambahkan telur atau pisang.'] },
+    { name: 'Singkong Goreng', keys: ['singkong', 'ubi goreng'], sub: '3 potong (± 100 g)', kcal: 260, p: 2, f: 12, c: 36, score: 40,
+      tips: ['Pilih singkong rebus atau kukus.', 'Tiriskan minyaknya.', 'Pasangkan dengan sayur.'] },
+    { name: 'Pentol / Bakso Bakar', keys: ['pentol', 'bakso bakar'], sub: '5 butir (± 100 g)', kcal: 230, p: 10, f: 12, c: 20, score: 35,
+      tips: ['Kurangi saus dan kecap.', 'Tambahkan sayur.', 'Batasi porsi.'] },
+    { name: 'Kerupuk', keys: ['kerupuk', 'krupuk'], sub: '1 genggam (± 20 g)', kcal: 90, p: 1, f: 5, c: 11, score: 30,
+      tips: ['Batasi 2–3 keping.', 'Jangan jadikan lauk utama.', 'Pasangkan dengan sayur.'] },
+    { name: 'Cuanki', keys: ['cuanki'], sub: '1 mangkuk (± 300 g)', kcal: 300, p: 12, f: 10, c: 38, score: 50,
+      tips: ['Tambahkan sayur.', 'Kurangi sambal dan kecap.', 'Pilih kuah yang tidak terlalu berminyak.'] },
+    { name: 'Otak-otak', keys: ['otak-otak', 'otak otak'], sub: '3 buah (± 90 g)', kcal: 140, p: 10, f: 5, c: 14, score: 55,
+      tips: ['Kurangi saus kacang.', 'Pasangkan dengan sayur.', 'Pilih yang dipanggang.'] },
+    { name: 'Jagung Rebus', keys: ['jagung'], sub: '1 buah sedang', kcal: 130, p: 4, f: 2, c: 29, score: 80,
+      tips: ['Pilih rebus atau bakar tanpa mentega.', 'Kurangi bumbu dan saus.', 'Bagus sebagai camilan.'] },
+    { name: 'Rujak Buah', keys: ['rujak'], sub: '1 porsi (± 200 g)', kcal: 160, p: 2, f: 2, c: 36, score: 70,
+      tips: ['Kurangi bumbu gula merah.', 'Pilih buah yang tidak terlalu manis.', 'Kurangi cabai bila perut sensitif.'] },
+    { name: 'Es Campur', keys: ['es campur'], sub: '1 mangkuk (± 300 ml)', kcal: 300, p: 3, f: 6, c: 60, score: 25,
+      tips: ['Kurangi sirup dan susu kental manis.', 'Pilih porsi kecil.', 'Batasi, hanya sesekali.'] },
+    { name: 'Es Cendol', keys: ['cendol', 'dawet'], sub: '1 gelas (± 300 ml)', kcal: 280, p: 2, f: 8, c: 50, score: 25,
+      tips: ['Kurangi santan dan gula merah.', 'Pilih ukuran kecil.', 'Batasi, hanya sesekali.'] },
+    { name: 'Minuman Sachet Manis', keys: ['pop ice', 'es sirup', 'minuman sachet'], sub: '1 gelas (± 250 ml)', kcal: 150, p: 1, f: 3, c: 30, score: 15,
+      tips: ['Kurangi takaran bubuk.', 'Ganti dengan air putih.', 'Batasi, hanya sesekali.'] }
+  ];
+
+
+  // Kategori untuk tab di daftar
+  const CATS = {
+    'Utama': ['Nasi Goreng','Gado-gado','Ayam Goreng + Nasi','Ayam Goreng','Nasi Putih','Mie Goreng','Bakso','Soto Ayam','Sate Ayam','Rendang','Nasi Uduk','Bubur Ayam','Ricebowl Ayam','Mie Ayam','Siomay & Batagor'],
+    'Sehat': ['Salad Buah','Salad Sayur','Pecel Sayur','Telur Rebus','Telur Dadar','Pisang','Jagung Rebus','Rujak Buah'],
+    'Jajanan': ['Gorengan','Tahu Goreng','Tempe Goreng','Pisang Goreng','Cireng','Cilok','Kentang Goreng','Seblak','Martabak Manis','Martabak Telur','Cimol','Telur Gulung','Basreng','Sempol','Tahu Bulat','Tahu Crispy','Risoles','Lumpia Goreng','Pastel','Dadar Gulung','Klepon','Onde-onde','Kue Cubit','Kue Lapis','Pukis','Cakwe','Roti Bakar','Singkong Goreng','Pentol / Bakso Bakar','Kerupuk','Cuanki','Otak-otak'],
+    'Minuman': ['Es Campur','Es Cendol','Minuman Sachet Manis','Minuman Bersoda','Teh Kemasan Manis','Kopi Susu','Boba / Teh Susu','Susu Cokelat','Yoghurt Manis'],
+    'Olahan pabrik': ['Mie Instan','Mie Instan Goreng','Nugget Ayam','Sosis Goreng','Kornet','Keripik Kentang','Biskuit','Wafer','Cokelat Batangan','Es Krim','Donat','Roti Tawar + Selai','Roti Manis','Burger','Pizza','Ayam Krispi','Sereal Sarapan','Permen']
+  };
+  foods.forEach(f => {
+    f.cat = 'Lainnya';
+    Object.keys(CATS).forEach(c => { if (CATS[c].includes(f.name)) f.cat = c; });
+    f.keys.push(f.name.toLowerCase()); // nama lengkap juga dikenali
+  });
+  // Tampilkan jumlah makanan yang tersedia
+  foodInput.placeholder = 'Pilih dari ' + foods.length + ' makanan';
+  document.querySelector('.sheet-head b').textContent = 'Pilih makanan (' + foods.length + ')';
+
+  // ===== Daftar makanan yang bisa diketuk =====
+  const sheet = document.getElementById('sheet');
+  const q = document.getElementById('q');
+  const chips = document.getElementById('chips');
+  const items = document.getElementById('items');
+  let activeCat = 'Semua';
+
+  let animateItems = false;
+  function openSheet() {
+    q.value = ''; activeCat = 'Semua'; animateItems = true;
+    renderSheet();
+    items.scrollTop = 0;
+    document.body.style.overflow = 'hidden';
+    requestAnimationFrame(() => sheet.classList.add('open'));
+  }
+  function closeSheet() {
+    sheet.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  function pick(name) { foodInput.value = name; updateBtn(); msg.style.display = 'none'; closeSheet(); }
+
+  function renderSheet() {
+    chips.innerHTML = '';
+    ['Semua'].concat(Object.keys(CATS)).forEach(c => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'chip' + (c === activeCat ? ' on' : '');
+      b.textContent = c;
+      b.onclick = () => { activeCat = c; renderSheet(); };
+      chips.appendChild(b);
+    });
+
+    const text = q.value.trim().toLowerCase();
+    items.innerHTML = '';
+    const list = foods.filter(f =>
+      (activeCat === 'Semua' || f.cat === activeCat) &&
+      (!text || f.name.toLowerCase().includes(text) || f.keys.some(k => k.includes(text) || text.includes(k)))
+    );
+    // makanan yang tidak ada di daftar: pakai teks yang diketik (dicari AI)
+    if (text && !list.some(f => f.name.toLowerCase() === text)) {
+      const b = document.createElement('button');
+      b.type = 'button'; b.className = 'item custom';
+      b.textContent = 'Pakai "' + q.value.trim() + '"';
+      const sm = document.createElement('small');
+      sm.textContent = 'Tidak ada di daftar? AI akan memperkirakan (butuh kunci AI)';
+      b.appendChild(sm);
+      b.onclick = () => pick(q.value.trim());
+      items.appendChild(b);
+    }
+    list.forEach((f, i) => {
+      const b = document.createElement('button');
+      b.type = 'button'; b.className = 'item' + (animateItems ? ' rise' : '');
+      if (animateItems) b.style.animationDelay = Math.min(i * 22, 300) + 'ms';
+      b.textContent = f.name;
+      const sm = document.createElement('small');
+      sm.textContent = f.sub + ' · ' + f.kcal + ' kkal';
+      b.appendChild(sm);
+      b.onclick = () => pick(f.name);
+      items.appendChild(b);
+    });
+    animateItems = false;
+  }
+  q.oninput = renderSheet;
+  foodInput.onclick = openSheet;
+  document.getElementById('sheetClose').onclick = closeSheet;
+  sheet.onclick = (e) => { if (e.target === sheet) closeSheet(); };
+  document.getElementById('clearFood').onclick = () => { foodInput.value = ''; updateBtn(); msg.style.display = 'none'; };
+
+  function findFood(text) {
+    text = text.toLowerCase().trim();
+    let best = null, bestLen = 0;
+    foods.forEach(f => f.keys.forEach(k => {
+      if (text.includes(k) && k.length > bestLen) { best = f; bestLen = k.length; }
+    }));
+    return best;
+  }
+
+  // Daftar kata kasar. Tambah kata baru di dalam tanda [ ], pisahkan dengan koma.
+  const badWords = ['afin', 'jancuk', 'asu'];
+  function hasBadWord(text) {
+    return badWords.some(w => new RegExp('\\b' + w + '\\b', 'i').test(text));
+  }
+
+  // ===== E. Tanya AI (Gemini atau Enrai) =====
+  async function askAI(base64, hint) {
+    const p = provSel.value;
+    const model = modelInput.value.trim() || PROV[p].model;
+    const key = keyInput.value.trim();
+    const subject = base64 ? 'foto makanan ini' : 'makanan bernama "' + hint + '"';
+    const hintLine = (base64 && hint) ? ' Pengguna bilang makanan ini adalah "' + hint + '"; pakai sebagai petunjuk tapi tetap sesuaikan dengan foto.' : '';
+    const prompt = 'Kamu adalah ahli gizi. Analisis ' + subject + '.' + hintLine +
+      ' Jika foto bukan makanan (misalnya wajah orang, benda, atau pemandangan), jawab {"is_food": false}.' +
+      ' Jika makanan, perkirakan gizi untuk SATU porsi yang terlihat (atau porsi umum jika tanpa foto).' +
+      ' Jawab HANYA JSON tanpa teks lain, format: {"is_food": true, "name": "nama makanan", "portion": "contoh: 1 piring (± 300 g)", "calories": angka kkal, "protein_g": angka, "fat_g": angka, "carbs_g": angka, "health_score": angka 0-100, "tips": ["saran 1", "saran 2", "saran 3"]}.' +
+      ' Skor 100 = sangat sehat dan seimbang. Semua teks dalam bahasa Indonesia, saran singkat dan praktis.';
+
+    let res, text;
+    if (p === 'gemini') {
+      const parts = [{ text: prompt }];
+      if (base64) parts.push({ inline_data: { mime_type: 'image/jpeg', data: base64 } });
+      res = await fetch('https://generativelanguage.googleapis.com/v1beta/models/' + encodeURIComponent(model) + ':generateContent', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
+        body: JSON.stringify({ contents: [{ parts }], generationConfig: { responseMimeType: 'application/json', temperature: 0.2 } })
+      });
+    } else {
+      // Enrai memakai format OpenAI
+      const content = base64
+        ? [{ type: 'text', text: prompt }, { type: 'image_url', image_url: { url: 'data:image/jpeg;base64,' + base64 } }]
+        : prompt;
+      res = await fetch('https://enrai.web.id/v1/chat/completions', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + key },
+        body: JSON.stringify({ model, messages: [{ role: 'user', content }], temperature: 0.2 })
+      });
+    }
+    if (!res.ok) {
+      const err = new Error('HTTP ' + res.status);
+      err.status = res.status;
+      throw err;
+    }
+    const data = await res.json();
+    if (p === 'gemini') {
+      text = (data.candidates && data.candidates[0] && data.candidates[0].content.parts || []).map(x => x.text || '').join('');
+    } else {
+      text = (data.choices && data.choices[0] && data.choices[0].message.content) || '';
+    }
+    // ambil bagian JSON saja, walau AI menambah teks lain
+    const a = text.indexOf('{'), b = text.lastIndexOf('}');
+    return JSON.parse(text.slice(a, b + 1));
+  }
+
+  function errorText(e) {
+    if (e.status === 400 && provSel.value === 'enrai') return 'Enrai menolak permintaan. Kemungkinan model ini tidak bisa membaca foto. Coba Gemini.';
+    if (e.status === 400 || e.status === 401 || e.status === 403) return 'Kunci AI ditolak. Periksa lagi kunci di Pengaturan AI.';
+    if (e.status === 404) return 'Nama model tidak ditemukan. Ganti nama model di Pengaturan AI.';
+    if (e.status === 429) return 'Batas pemakaian sedang penuh. Coba lagi beberapa saat lagi.';
+    if (e.status >= 500) return 'Layanan AI sedang bermasalah. Coba lagi nanti.';
+    if (e instanceof SyntaxError) return 'Jawaban AI tidak terbaca (mungkin model tidak mengerti foto). Coba analisis ulang atau ganti penyedia.';
+    return 'Gagal terhubung ke AI. Periksa internet. Jika memakai Enrai, bisa jadi layanannya belum mengizinkan akses dari browser; coba Gemini.';
+  }
+
+  // ===== F. Tombol Analisis =====
+  scanBtn.onclick = async () => {
+    const name = foodInput.value.trim();
+    msg.style.display = 'none';
+
+    if (name && hasBadWord(name)) {
+      result.classList.remove('show');
+      showMsg('Kata kasar tidak bisa dianalisis. Isi dengan nama makanan, misalnya nasi goreng.');
+      return;
+    }
+
+    const local = name ? findFood(name) : null;
+    const hasKey = keyInput.value.trim() !== '';
+
+    // Tanpa foto dan namanya ada di daftar: langsung pakai daftar bawaan
+    if (!photoFile && local) { showResult(local, 'list'); return; }
+
+    // Perlu AI tapi belum ada kunci
+    if (!hasKey) {
+      if (local) { showResult(local, 'list'); return; }
+      result.classList.remove('show');
+      if (!name) {
+        showMsg('Tanpa kunci AI, foto belum bisa dikenali. Pilih nama makanannya dari daftar.');
+        openSheet();
+      } else {
+        document.getElementById('settings').open = true;
+        showMsg('Makanan ini di luar daftar, jadi butuh kunci AI. Isi dulu di Pengaturan AI.');
+      }
+      return;
+    }
+
+    scanBtn.disabled = true;
+    scanBtn.textContent = 'Menganalisis…';
+    frame.classList.add('scanning');
+    try {
+      const b64 = photoFile ? await shrinkPhoto() : null;
+      const r = await askAI(b64, name);
+      if (!r.is_food) {
+        result.classList.remove('show');
+        showMsg('Ini tidak terlihat seperti makanan. Coba foto makanannya langsung.');
+      } else {
+        const n = v => Math.max(0, Math.round(Number(v) || 0));
+        showResult({
+          name: r.name || 'Makanan', sub: r.portion || '',
+          kcal: n(r.calories), p: n(r.protein_g), f: n(r.fat_g), c: n(r.carbs_g),
+          score: Math.min(100, n(r.health_score)), tips: Array.isArray(r.tips) ? r.tips : []
+        }, 'ai');
+      }
+    } catch (e) {
+      result.classList.remove('show');
+      showMsg(errorText(e));
+    } finally {
+      frame.classList.remove('scanning');
+      scanBtn.textContent = 'Analisis ulang';
+      updateBtn();
+    }
+  };
+
+  // ===== G. Menampilkan hasil =====
+  function showResult(food, source) {
+    note.textContent = source === 'ai'
+      ? 'Perkiraan dari AI, bisa meleset. Bukan pengganti saran dokter atau ahli gizi.'
+      : 'Perkiraan untuk satu porsi umum dari daftar bawaan.';
+    document.getElementById('foodName').textContent = food.name;
+    document.getElementById('foodSub').textContent = food.sub;
+    document.getElementById('kcal').textContent = food.kcal;
+    document.getElementById('pTxt').textContent = food.p + ' g';
+    document.getElementById('fTxt').textContent = food.f + ' g';
+    document.getElementById('cTxt').textContent = food.c + ' g';
+    result.classList.add('show');
+
+    // bar dihitung dari batas harian kasar: protein 60 g, lemak 65 g, karbo 300 g
+    setTimeout(() => {
+      document.getElementById('pBar').style.width = Math.min(food.p / 60 * 100, 100) + '%';
+      document.getElementById('fBar').style.width = Math.min(food.f / 65 * 100, 100) + '%';
+      document.getElementById('cBar').style.width = Math.min(food.c / 300 * 100, 100) + '%';
+    }, 50);
+
+    const sc = document.getElementById('score');
+    const color = food.score >= 70 ? 'var(--leaf)' : food.score >= 50 ? 'var(--mango)' : 'var(--chili)';
+    sc.style.setProperty('--p', food.score);
+    sc.style.setProperty('--c', color);
+    document.getElementById('scoreNum').textContent = food.score;
+    document.getElementById('scoreLabel').textContent =
+      food.score >= 70 ? 'Cukup sehat' : food.score >= 50 ? 'Lumayan, bisa lebih baik' : 'Perlu diperbaiki';
+    document.getElementById('scoreDesc').textContent = 'Skor 0–100 berdasarkan keseimbangan gizi.';
+
+    const list = document.getElementById('tipList');
+    list.innerHTML = '';
+    food.tips.forEach(t => { const li = document.createElement('li'); li.textContent = t; list.appendChild(li); });
+
+    result.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  // Agar bisa dipasang seperti aplikasi dan jalan offline
+  if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
+    navigator.serviceWorker.register('sw.js').catch(() => {});
+  }
+</script>
+</body>
+</html>
